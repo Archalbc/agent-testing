@@ -1,4 +1,15 @@
-def calculate_average(numbers):
+from typing import List
+
+
+def calculate_average(numbers: List[float]) -> float:
+    """Calculate the average of an array of floats.
+    
+    Args:
+        numbers: A list of float values
+        
+    Returns:
+        float: The average of the input array
+    """
     total = 0
     for num in numbers:
         total += num
